@@ -1,4 +1,7 @@
-import { SlashCommandBuilder, InteractionContextType } from "discord.js"
+import { 
+  SlashCommandBuilder, 
+  InteractionContextType 
+} from "discord.js"
 
 export const commands = [
   new SlashCommandBuilder().setName("help").setDescription("Справка по командам бота").setContexts(InteractionContextType.BotDM),
@@ -17,3 +20,9 @@ export const commands = [
   ,new SlashCommandBuilder().setContexts(InteractionContextType.BotDM).setName("health").setDescription("Показать состояние бота и расчёта")
   ,new SlashCommandBuilder().setContexts(InteractionContextType.BotDM).setName("preview_salary").setDescription("Предварительный расчёт зарплаты за текущую неделю")
 ].map(c => c.toJSON());
+
+
+
+export const ownerId = "921387977261850625";
+export const moderatorRoleId = env.MODERATOR_ROLE_ID;
+

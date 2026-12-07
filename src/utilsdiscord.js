@@ -1,8 +1,7 @@
-/*import { 
-	interaction
-
+import { 
+	MessageFlags
 } from "discord.js";
-*/
+
 
 async function safeShowModal(interaction, modal) {
   try {
