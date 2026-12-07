@@ -3,7 +3,7 @@ import {
 } from "discord.js";
 
 
-async function safeShowModal(interaction, modal) {
+export async function safeShowModal(interaction, modal) {
   try {
     return await interaction.showModal(modal);
   } catch (error) {
@@ -19,7 +19,7 @@ async function safeShowModal(interaction, modal) {
 
 
 
-async function replyIfPossible(interaction, payload) {
+export async function replyIfPossible(interaction, payload) {
   if (interaction.replied || interaction.deferred) return;
   try {
     await sendReply(interaction, payload);
